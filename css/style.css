@@ -758,3 +758,9 @@ body.區塊全螢幕中 .全螢幕主體 > .按鈕列 { flex: 0 0 auto; margin: 
   body.區塊全螢幕中 .全螢幕主體 { padding: 10px 12px !important; }
 }
 .影片全螢幕列 { margin-top: 10px; }
+
+/* ---------- 互動遊戲（內嵌的小遊戲） ---------- */
+.遊戲框 { border: 4px solid var(--綠深); border-radius: var(--圓); overflow: hidden; background: #f1f8e9; box-shadow: var(--陰影); }
+.遊戲框 iframe { display: block; width: 100%; height: min(78vh, 780px); min-height: 520px; border: 0; }
+a.次要鈕 { display: inline-block; text-decoration: none; }
+@media (min-width: 700px) and (max-width: 1250px) { .遊戲框 { margin: 0 56px; } }
