@@ -6,7 +6,7 @@
 <title>水魔法師｜教學網</title>
 <!-- 內嵌的分頁小圖示，順便避免每次載入都對 favicon.ico 發出 404 -->
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>💧</text></svg>">
-<link rel="stylesheet" href="css/style.css?v=game-20261211-v1">
+<link rel="stylesheet" href="css/style.css?v=pause-btn-20261214-v1">
 </head>
 <body>
 
@@ -140,8 +140,9 @@
   <div class="卡片">
     <h3 id="課文標題"></h3>
     <div id="課文內容"></div>
-    <div class="按鈕列">
+    <div class="按鈕列 置中 課文朗讀列">
       <button class="主要鈕" id="鈕課文朗讀">🔊 朗讀全文（連續播放）</button>
+      <button class="次要鈕 暫停鈕" type="button" disabled>⏸ 暫停</button>
     </div>
   </div>
 </section>
@@ -301,11 +302,11 @@
 <canvas id="畫布" class="畫布"></canvas>
 
 <!-- 改版時把 v 加 1，避免瀏覽器沿用舊快取 -->
-<script src="js/config.js?v=rollcall-replay-20261116-v1"></script>
-<script src="js/data.js?v=rollcall-replay-20261116-v1"></script>
-<script src="js/speech.js?v=rollcall-replay-20261116-v1"></script>
-<script src="js/tools.js?v=rollcall-replay-20261116-v1"></script>
-<script src="js/app.js?v=rollcall-replay-20261116-v1"></script>
+<script src="js/config.js?v=pause-btn-20261214-v1"></script>
+<script src="js/data.js?v=pause-btn-20261214-v1"></script>
+<script src="js/speech.js?v=pause-btn-20261214-v1"></script>
+<script src="js/tools.js?v=pause-btn-20261214-v1"></script>
+<script src="js/app.js?v=pause-btn-20261214-v1"></script>
 </body>
 </html>
 
